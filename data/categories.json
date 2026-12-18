@@ -1,0 +1,186 @@
+{
+ "categories": [
+  {
+   "id": "ssc",
+   "icon": "SSC",
+   "color": "#2563eb",
+   "name": {
+    "en": "SSC",
+    "hi": "एसएससी"
+   },
+   "desc": {
+    "en": "Staff Selection Commission exams",
+    "hi": "कर्मचारी चयन आयोग की परीक्षाएँ"
+   }
+  },
+  {
+   "id": "upsc",
+   "icon": "UPSC",
+   "color": "#7c3aed",
+   "name": {
+    "en": "UPSC",
+    "hi": "यूपीएससी"
+   },
+   "desc": {
+    "en": "Union Public Service Commission exams",
+    "hi": "संघ लोक सेवा आयोग की परीक्षाएँ"
+   }
+  },
+  {
+   "id": "banking",
+   "icon": "BANK",
+   "color": "#0d9488",
+   "name": {
+    "en": "Banking & Insurance",
+    "hi": "बैंकिंग और बीमा"
+   },
+   "desc": {
+    "en": "Bank, RBI, NABARD and insurance recruitment",
+    "hi": "बैंक, आरबीआई, नाबार्ड और बीमा भर्ती"
+   }
+  },
+  {
+   "id": "railway",
+   "icon": "RRB",
+   "color": "#ea580c",
+   "name": {
+    "en": "Railway",
+    "hi": "रेलवे"
+   },
+   "desc": {
+    "en": "Railway Recruitment Board and RPF exams",
+    "hi": "रेलवे भर्ती बोर्ड और आरपीएफ परीक्षाएँ"
+   }
+  },
+  {
+   "id": "defence",
+   "icon": "DEF",
+   "color": "#4d7c0f",
+   "name": {
+    "en": "Defence",
+    "hi": "रक्षा"
+   },
+   "desc": {
+    "en": "Army, Navy, Air Force, NDA, CDS and Coast Guard",
+    "hi": "सेना, नौसेना, वायुसेना, एनडीए, सीडीएस और तटरक्षक"
+   }
+  },
+  {
+   "id": "police",
+   "icon": "POL",
+   "color": "#4f46e5",
+   "name": {
+    "en": "Police",
+    "hi": "पुलिस"
+   },
+   "desc": {
+    "en": "State and Delhi police constable and SI exams",
+    "hi": "राज्य और दिल्ली पुलिस कांस्टेबल व एसआई परीक्षाएँ"
+   }
+  },
+  {
+   "id": "state",
+   "icon": "PSC",
+   "color": "#e11d48",
+   "name": {
+    "en": "State PSC",
+    "hi": "राज्य लोक सेवा आयोग"
+   },
+   "desc": {
+    "en": "State Public Service Commission exams",
+    "hi": "राज्य लोक सेवा आयोग की परीक्षाएँ"
+   }
+  },
+  {
+   "id": "subordinate",
+   "icon": "SSB",
+   "color": "#d97706",
+   "name": {
+    "en": "State Govt Jobs",
+    "hi": "राज्य सरकार की नौकरियाँ"
+   },
+   "desc": {
+    "en": "State staff selection board and subordinate service exams",
+    "hi": "राज्य कर्मचारी चयन बोर्ड और अधीनस्थ सेवा परीक्षाएँ"
+   }
+  },
+  {
+   "id": "teaching",
+   "icon": "TET",
+   "color": "#db2777",
+   "name": {
+    "en": "Teaching",
+    "hi": "शिक्षण"
+   },
+   "desc": {
+    "en": "TET, KVS, NVS, UGC NET and teacher recruitment",
+    "hi": "टीईटी, केवीएस, एनवीएस, यूजीसी नेट और शिक्षक भर्ती"
+   }
+  },
+  {
+   "id": "engineering",
+   "icon": "ENG",
+   "color": "#0284c7",
+   "name": {
+    "en": "Engineering",
+    "hi": "इंजीनियरिंग"
+   },
+   "desc": {
+    "en": "JE, ESE, GATE and technical recruitment",
+    "hi": "जेई, ईएसई, गेट और तकनीकी भर्ती"
+   }
+  },
+  {
+   "id": "law",
+   "icon": "LAW",
+   "color": "#a16207",
+   "name": {
+    "en": "Judiciary & Law",
+    "hi": "न्यायिक सेवा और विधि"
+   },
+   "desc": {
+    "en": "Civil judge and judicial service exams",
+    "hi": "सिविल जज और न्यायिक सेवा परीक्षाएँ"
+   }
+  },
+  {
+   "id": "medical",
+   "icon": "MED",
+   "color": "#dc2626",
+   "name": {
+    "en": "Medical & Nursing",
+    "hi": "चिकित्सा और नर्सिंग"
+   },
+   "desc": {
+    "en": "AIIMS, ESIC and health department recruitment",
+    "hi": "एम्स, ईएसआईसी और स्वास्थ्य विभाग भर्ती"
+   }
+  },
+  {
+   "id": "central",
+   "icon": "GOV",
+   "color": "#64748b",
+   "name": {
+    "en": "Other Central Govt",
+    "hi": "अन्य केंद्र सरकार"
+   },
+   "desc": {
+    "en": "EPFO, India Post, FCI, DRDO, ISRO, IB and more",
+    "hi": "ईपीएफओ, इंडिया पोस्ट, एफसीआई, डीआरडीओ, इसरो, आईबी और अन्य"
+   }
+  },
+  {
+   "id": "other",
+   "icon": "GS",
+   "color": "#0f766e",
+   "name": {
+    "en": "GK & Practice",
+    "hi": "जीके और अभ्यास"
+   },
+   "desc": {
+    "en": "Subject-wise practice and general studies",
+    "hi": "विषयवार अभ्यास और सामान्य अध्ययन"
+   }
+  }
+ ]
+}

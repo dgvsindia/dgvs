@@ -1,0 +1,270 @@
+{
+ "id": "upsc-prelims-gs1-sample-01",
+ "title": {
+  "en": "UPSC Prelims GS Paper 1 Style Mock Test 1",
+  "hi": "UPSC प्रारंभिक GS पेपर 1 शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "upsc",
+  "exam": "UPSC CSE Prelims",
+  "type": "full",
+  "free": true,
+  "level": "Sample",
+  "examId": "upsc-cse"
+ },
+ "duration": 12,
+ "sectionwise": false,
+ "marking": {
+  "correct": 2,
+  "wrong": 0.67
+ },
+ "sections": [
+  {
+   "id": "gs1",
+   "name": {
+    "en": "General Studies Paper I",
+    "hi": "सामान्य अध्ययन पेपर I"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "On which date did the Constituent Assembly adopt the Constitution of India?",
+      "hi": "संविधान सभा ने भारत का संविधान किस तिथि को अपनाया था?"
+     },
+     "o": {
+      "en": [
+       "15 August 1947",
+       "26 November 1949",
+       "26 January 1950",
+       "9 December 1946"
+      ],
+      "hi": [
+       "15 अगस्त 1947",
+       "26 नवंबर 1949",
+       "26 जनवरी 1950",
+       "9 दिसंबर 1946"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.",
+      "hi": "संविधान 26 नवंबर 1949 को अपनाया गया और 26 जनवरी 1950 को लागू हुआ।"
+     }
+    },
+    {
+     "q": {
+      "en": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+      "hi": "संविधान सभा की प्रारूप समिति के अध्यक्ष कौन थे?"
+     },
+     "o": {
+      "en": [
+       "Rajendra Prasad",
+       "B. R. Ambedkar",
+       "J. L. Nehru",
+       "Sardar Patel"
+      ],
+      "hi": [
+       "राजेंद्र प्रसाद",
+       "बी. आर. आंबेडकर",
+       "जे. एल. नेहरू",
+       "सरदार पटेल"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Dr B. R. Ambedkar chaired the Drafting Committee.",
+      "hi": "डॉ. बी. आर. आंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+     }
+    },
+    {
+     "q": {
+      "en": "Under which Article can the President proclaim a National Emergency?",
+      "hi": "राष्ट्रपति किस अनुच्छेद के अंतर्गत राष्ट्रीय आपातकाल की घोषणा कर सकता है?"
+     },
+     "o": {
+      "en": [
+       "Article 352",
+       "Article 356",
+       "Article 360",
+       "Article 370"
+      ],
+      "hi": [
+       "अनुच्छेद 352",
+       "अनुच्छेद 356",
+       "अनुच्छेद 360",
+       "अनुच्छेद 370"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Article 352 deals with National Emergency, 356 with State Emergency and 360 with Financial Emergency.",
+      "hi": "अनुच्छेद 352 राष्ट्रीय आपातकाल, 356 राज्य आपातकाल और 360 वित्तीय आपातकाल से संबंधित है।"
+     }
+    },
+    {
+     "q": {
+      "en": "What is the maximum strength of the Rajya Sabha as laid down in the Constitution?",
+      "hi": "संविधान में राज्य सभा की अधिकतम सदस्य संख्या कितनी निर्धारित है?"
+     },
+     "o": {
+      "en": [
+       "238",
+       "245",
+       "250",
+       "552"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Article 80 fixes the maximum strength at 250 (238 elected + 12 nominated).",
+      "hi": "अनुच्छेद 80 के अनुसार अधिकतम संख्या 250 है (238 निर्वाचित + 12 मनोनीत)।"
+     }
+    },
+    {
+     "q": {
+      "en": "The Harappan site Dholavira is located in which Indian state?",
+      "hi": "हड़प्पा स्थल धोलावीरा भारत के किस राज्य में स्थित है?"
+     },
+     "o": {
+      "en": [
+       "Rajasthan",
+       "Haryana",
+       "Gujarat",
+       "Punjab"
+      ],
+      "hi": [
+       "राजस्थान",
+       "हरियाणा",
+       "गुजरात",
+       "पंजाब"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Dholavira is in Kachchh district, Gujarat, and is a UNESCO World Heritage Site.",
+      "hi": "धोलावीरा गुजरात के कच्छ ज़िले में है और यूनेस्को विश्व धरोहर स्थल है।"
+     }
+    },
+    {
+     "q": {
+      "en": "In which year was the Battle of Plassey fought?",
+      "hi": "प्लासी का युद्ध किस वर्ष लड़ा गया था?"
+     },
+     "o": {
+      "en": [
+       "1757",
+       "1764",
+       "1857",
+       "1699"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Robert Clive defeated Siraj-ud-Daulah at Plassey in 1757.",
+      "hi": "रॉबर्ट क्लाइव ने 1757 में प्लासी में सिराजुद्दौला को हराया।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which river is known as the \"Sorrow of Bihar\"?",
+      "hi": "किस नदी को \"बिहार का शोक\" कहा जाता है?"
+     },
+     "o": {
+      "en": [
+       "Gandak",
+       "Kosi",
+       "Son",
+       "Bagmati"
+      ],
+      "hi": [
+       "गंडक",
+       "कोसी",
+       "सोन",
+       "बागमती"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The Kosi changes its course often and causes devastating floods in Bihar.",
+      "hi": "कोसी बार-बार अपना मार्ग बदलती है और बिहार में भीषण बाढ़ लाती है।"
+     }
+    },
+    {
+     "q": {
+      "en": "The Montreal Protocol is related to which of the following?",
+      "hi": "मॉन्ट्रियल प्रोटोकॉल किससे संबंधित है?"
+     },
+     "o": {
+      "en": [
+       "Climate change and carbon emissions",
+       "Substances that deplete the ozone layer",
+       "Trade in endangered species",
+       "Protection of wetlands"
+      ],
+      "hi": [
+       "जलवायु परिवर्तन और कार्बन उत्सर्जन",
+       "ओज़ोन परत को क्षति पहुँचाने वाले पदार्थ",
+       "लुप्तप्राय प्रजातियों का व्यापार",
+       "आर्द्रभूमि का संरक्षण"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The Montreal Protocol (1987) phases out ozone-depleting substances such as CFCs.",
+      "hi": "मॉन्ट्रियल प्रोटोकॉल (1987) CFC जैसे ओज़ोन-क्षयकारी पदार्थों को चरणबद्ध ढंग से समाप्त करता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Consider the following statements:\n1. The Speaker of the Lok Sabha is elected by the members of the Lok Sabha.\n2. The Speaker votes in every division of the House.\nWhich of the statements given above is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. लोकसभा अध्यक्ष का निर्वाचन लोकसभा के सदस्यों द्वारा किया जाता है।\n2. अध्यक्ष सदन के प्रत्येक मतविभाजन में मतदान करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+     },
+     "o": {
+      "en": [
+       "1 only",
+       "2 only",
+       "Both 1 and 2",
+       "Neither 1 nor 2"
+      ],
+      "hi": [
+       "केवल 1",
+       "केवल 2",
+       "1 और 2 दोनों",
+       "न तो 1 और न ही 2"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Statement 1 is correct. The Speaker does not vote normally and uses a casting vote only in case of a tie, so statement 2 is wrong.",
+      "hi": "कथन 1 सही है। अध्यक्ष सामान्यतः मतदान नहीं करता, केवल मत बराबर होने पर निर्णायक मत देता है, इसलिए कथन 2 गलत है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which of the following is a Kharif crop?",
+      "hi": "निम्नलिखित में से कौन-सी खरीफ़ की फसल है?"
+     },
+     "o": {
+      "en": [
+       "Wheat",
+       "Mustard",
+       "Gram",
+       "Rice"
+      ],
+      "hi": [
+       "गेहूँ",
+       "सरसों",
+       "चना",
+       "चावल"
+      ]
+     },
+     "a": 3,
+     "e": {
+      "en": "Rice is sown with the monsoon in June-July; wheat, mustard and gram are Rabi crops.",
+      "hi": "चावल जून-जुलाई में मानसून के साथ बोया जाता है; गेहूँ, सरसों और चना रबी की फसलें हैं।"
+     }
+    }
+   ]
+  }
+ ]
+}

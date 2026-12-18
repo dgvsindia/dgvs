@@ -1,0 +1,156 @@
+{
+ "tests": [
+  {
+   "id": "ctet-paper1-sample-01",
+   "file": "data/tests/ctet-paper1-sample-01.json",
+   "title": {
+    "en": "CTET Paper I Style Mock Test 1",
+    "hi": "सीटीईटी पेपर I शैली मॉक टेस्ट 1"
+   },
+   "cat": "teaching",
+   "exam": "CTET",
+   "examId": "ctet",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "questions": 12,
+   "minutes": 12,
+   "marks": 12,
+   "sections": 4,
+   "sectionwise": false
+  },
+  {
+   "id": "ibps-po-prelims-sample-01",
+   "file": "data/tests/ibps-po-prelims-sample-01.json",
+   "title": {
+    "en": "IBPS PO Prelims Style Mock Test 1",
+    "hi": "आईबीपीएस पीओ प्रारंभिक शैली मॉक टेस्ट 1"
+   },
+   "cat": "banking",
+   "exam": "IBPS PO",
+   "examId": "ibps-po",
+   "type": "sectional",
+   "free": true,
+   "level": "Sample",
+   "questions": 12,
+   "minutes": 12,
+   "marks": 12,
+   "sections": 3,
+   "sectionwise": true
+  },
+  {
+   "id": "polity-practice-01",
+   "file": "data/tests/polity-practice-01.json",
+   "title": {
+    "en": "Indian Polity Practice Test 1",
+    "hi": "भारतीय राजव्यवस्था अभ्यास टेस्ट 1"
+   },
+   "cat": "other",
+   "exam": "General Studies",
+   "examId": "",
+   "type": "practice",
+   "free": true,
+   "level": "Practice",
+   "questions": 10,
+   "minutes": 10,
+   "marks": 10,
+   "sections": 1,
+   "sectionwise": false
+  },
+  {
+   "id": "rrb-ntpc-cbt1-sample-01",
+   "file": "data/tests/rrb-ntpc-cbt1-sample-01.json",
+   "title": {
+    "en": "RRB NTPC CBT-1 Style Mock Test 1",
+    "hi": "आरआरबी एनटीपीसी सीबीटी-1 शैली मॉक टेस्ट 1"
+   },
+   "cat": "railway",
+   "exam": "RRB NTPC",
+   "examId": "rrb-ntpc-grad",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "questions": 12,
+   "minutes": 15,
+   "marks": 12,
+   "sections": 3,
+   "sectionwise": false
+  },
+  {
+   "id": "science-practice-01",
+   "file": "data/tests/science-practice-01.json",
+   "title": {
+    "en": "General Science Practice Test 1",
+    "hi": "सामान्य विज्ञान अभ्यास टेस्ट 1"
+   },
+   "cat": "other",
+   "exam": "General Studies",
+   "examId": "",
+   "type": "practice",
+   "free": true,
+   "level": "Practice",
+   "questions": 10,
+   "minutes": 10,
+   "marks": 10,
+   "sections": 1,
+   "sectionwise": false
+  },
+  {
+   "id": "ssc-cgl-tier1-sample-01",
+   "file": "data/tests/ssc-cgl-tier1-sample-01.json",
+   "title": {
+    "en": "SSC CGL Tier-1 Style Mock Test 1",
+    "hi": "SSC CGL टियर-1 शैली मॉक टेस्ट 1"
+   },
+   "cat": "ssc",
+   "exam": "SSC CGL",
+   "examId": "ssc-cgl",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "questions": 20,
+   "minutes": 20,
+   "marks": 40,
+   "sections": 4,
+   "sectionwise": false
+  },
+  {
+   "id": "up-police-constable-sample-01",
+   "file": "data/tests/up-police-constable-sample-01.json",
+   "title": {
+    "en": "UP Police Constable Style Mock Test 1",
+    "hi": "यूपी पुलिस कांस्टेबल शैली मॉक टेस्ट 1"
+   },
+   "cat": "police",
+   "exam": "UP Police Constable",
+   "examId": "up-police-constable",
+   "type": "sectional",
+   "free": true,
+   "level": "Sample",
+   "questions": 12,
+   "minutes": 12,
+   "marks": 24,
+   "sections": 4,
+   "sectionwise": true
+  },
+  {
+   "id": "upsc-prelims-gs1-sample-01",
+   "file": "data/tests/upsc-prelims-gs1-sample-01.json",
+   "title": {
+    "en": "UPSC Prelims GS Paper 1 Style Mock Test 1",
+    "hi": "UPSC प्रारंभिक GS पेपर 1 शैली मॉक टेस्ट 1"
+   },
+   "cat": "upsc",
+   "exam": "UPSC CSE Prelims",
+   "examId": "upsc-cse",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "questions": 10,
+   "minutes": 12,
+   "marks": 20,
+   "sections": 1,
+   "sectionwise": false
+  }
+ ]
+}

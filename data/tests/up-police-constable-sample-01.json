@@ -1,0 +1,339 @@
+{
+ "id": "up-police-constable-sample-01",
+ "title": {
+  "en": "UP Police Constable Style Mock Test 1",
+  "hi": "यूपी पुलिस कांस्टेबल शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "police",
+  "exam": "UP Police Constable",
+  "type": "sectional",
+  "free": true,
+  "level": "Sample",
+  "examId": "up-police-constable"
+ },
+ "duration": 12,
+ "sectionwise": true,
+ "marking": {
+  "correct": 2,
+  "wrong": 0.5
+ },
+ "sections": [
+  {
+   "id": "gk",
+   "minutes": 3,
+   "name": {
+    "en": "General Knowledge",
+    "hi": "सामान्य ज्ञान"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the capital of Uttar Pradesh?",
+      "hi": "उत्तर प्रदेश की राजधानी कौन-सी है?"
+     },
+     "o": {
+      "en": [
+       "Varanasi",
+       "Lucknow",
+       "Kanpur",
+       "Prayagraj"
+      ],
+      "hi": [
+       "वाराणसी",
+       "लखनऊ",
+       "कानपुर",
+       "प्रयागराज"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Lucknow is the capital of Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश की राजधानी लखनऊ है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Where does the river Ganga originate?",
+      "hi": "गंगा नदी का उद्गम स्थल कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "Gangotri (Gaumukh)",
+       "Yamunotri",
+       "Badrinath",
+       "Kedarnath"
+      ],
+      "hi": [
+       "गंगोत्री (गोमुख)",
+       "यमुनोत्री",
+       "बद्रीनाथ",
+       "केदारनाथ"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "The Bhagirathi, the source stream of the Ganga, rises at the Gangotri glacier (Gaumukh).",
+      "hi": "गंगा की मुख्य धारा भागीरथी का उद्गम गंगोत्री हिमनद (गोमुख) से होता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "In which city is the Taj Mahal located?",
+      "hi": "ताजमहल किस शहर में स्थित है?"
+     },
+     "o": {
+      "en": [
+       "Delhi",
+       "Jaipur",
+       "Agra",
+       "Lucknow"
+      ],
+      "hi": [
+       "दिल्ली",
+       "जयपुर",
+       "आगरा",
+       "लखनऊ"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "The Taj Mahal stands on the bank of the Yamuna in Agra.",
+      "hi": "ताजमहल आगरा में यमुना नदी के किनारे स्थित है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hindi",
+   "minutes": 3,
+   "name": {
+    "en": "General Hindi",
+    "hi": "सामान्य हिंदी"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Which is a synonym of 'Surya' (Sun)?",
+      "hi": "'सूर्य' का पर्यायवाची शब्द कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "Nishakar",
+       "Dinkar",
+       "Mayank",
+       "Rajneesh"
+      ],
+      "hi": [
+       "निशाकर",
+       "दिनकर",
+       "मयंक",
+       "रजनीश"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "'Dinkar' means the Sun; the others are synonyms of the Moon.",
+      "hi": "'दिनकर' का अर्थ सूर्य है; बाकी शब्द चंद्रमा के पर्याय हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "What is the antonym of 'Andhkar' (darkness)?",
+      "hi": "'अंधकार' का विलोम शब्द कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "Prakash",
+       "Andhera",
+       "Raat",
+       "Tam"
+      ],
+      "hi": [
+       "प्रकाश",
+       "अँधेरा",
+       "रात",
+       "तम"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "The opposite of darkness is light (Prakash).",
+      "hi": "'अंधकार' का विलोम 'प्रकाश' है।"
+     }
+    },
+    {
+     "q": {
+      "en": "In which script is Hindi written?",
+      "hi": "हिंदी भाषा किस लिपि में लिखी जाती है?"
+     },
+     "o": {
+      "en": [
+       "Roman",
+       "Gurmukhi",
+       "Devanagari",
+       "Brahmi"
+      ],
+      "hi": [
+       "रोमन",
+       "गुरुमुखी",
+       "देवनागरी",
+       "ब्राह्मी"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Hindi is written in the Devanagari script.",
+      "hi": "हिंदी देवनागरी लिपि में लिखी जाती है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maths",
+   "minutes": 3,
+   "name": {
+    "en": "Numerical Ability",
+    "hi": "संख्यात्मक योग्यता"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is the value of 15 + 25 × 2?",
+      "hi": "15 + 25 × 2 का मान क्या होगा?"
+     },
+     "o": {
+      "en": [
+       "80",
+       "65",
+       "70",
+       "55"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "By BODMAS, multiply first: 25×2 = 50, then 15+50 = 65.",
+      "hi": "BODMAS के अनुसार पहले गुणा: 25×2 = 50, फिर 15+50 = 65।"
+     }
+    },
+    {
+     "q": {
+      "en": "What is 15% of 20?",
+      "hi": "20 का 15% कितना होता है?"
+     },
+     "o": {
+      "en": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "20 × 15/100 = 3.",
+      "hi": "20 × 15/100 = 3।"
+     }
+    },
+    {
+     "q": {
+      "en": "A rectangle is 10 cm long and 5 cm wide. What is its area?",
+      "hi": "एक आयत की लंबाई 10 सेमी और चौड़ाई 5 सेमी है। उसका क्षेत्रफल क्या है?"
+     },
+     "o": {
+      "en": [
+       "15 sq cm",
+       "30 sq cm",
+       "50 sq cm",
+       "100 sq cm"
+      ],
+      "hi": [
+       "15 वर्ग सेमी",
+       "30 वर्ग सेमी",
+       "50 वर्ग सेमी",
+       "100 वर्ग सेमी"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Area = length × breadth = 10 × 5 = 50 sq cm.",
+      "hi": "क्षेत्रफल = लंबाई × चौड़ाई = 10 × 5 = 50 वर्ग सेमी।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reasoning",
+   "minutes": 3,
+   "name": {
+    "en": "Mental Aptitude & Reasoning",
+    "hi": "मानसिक अभिक्षमता एवं तर्कशक्ति"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Complete the series: 3, 6, 9, 12, ?",
+      "hi": "श्रृंखला पूरी कीजिए: 3, 6, 9, 12, ?"
+     },
+     "o": {
+      "en": [
+       "14",
+       "15",
+       "16",
+       "18"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Each term adds 3, so the next term is 15.",
+      "hi": "प्रत्येक पद में 3 जुड़ता है, अतः अगला पद 15 है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Select the odd one out: Chair, Table, Sofa, Apple",
+      "hi": "विषम चुनिए: कुर्सी, मेज़, सोफ़ा, सेब"
+     },
+     "o": {
+      "en": [
+       "Chair",
+       "Table",
+       "Sofa",
+       "Apple"
+      ],
+      "hi": [
+       "कुर्सी",
+       "मेज़",
+       "सोफ़ा",
+       "सेब"
+      ]
+     },
+     "a": 3,
+     "e": {
+      "en": "Apple is a fruit; the others are furniture.",
+      "hi": "सेब फल है, बाकी सब फ़र्नीचर हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "If A=1, B=2, C=3 and so on, what is the sum of the letters of BAD?",
+      "hi": "यदि A=1, B=2, C=3 ..., तो BAD के अक्षरों का योग क्या होगा?"
+     },
+     "o": {
+      "en": [
+       "5",
+       "6",
+       "7",
+       "8"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "B=2, A=1, D=4, sum = 7.",
+      "hi": "B=2, A=1, D=4, योग = 7।"
+     }
+    }
+   ]
+  }
+ ]
+}

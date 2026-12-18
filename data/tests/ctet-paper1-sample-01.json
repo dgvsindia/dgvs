@@ -1,0 +1,335 @@
+{
+ "id": "ctet-paper1-sample-01",
+ "title": {
+  "en": "CTET Paper I Style Mock Test 1",
+  "hi": "सीटीईटी पेपर I शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "teaching",
+  "exam": "CTET",
+  "examId": "ctet",
+  "type": "full",
+  "free": true,
+  "level": "Sample"
+ },
+ "duration": 12,
+ "sectionwise": false,
+ "marking": {
+  "correct": 1,
+  "wrong": 0
+ },
+ "sections": [
+  {
+   "id": "cdp",
+   "name": {
+    "en": "Child Development & Pedagogy",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Which psychologist proposed the stages of cognitive development: sensorimotor, preoperational, concrete operational and formal operational?",
+      "hi": "संज्ञानात्मक विकास की अवस्थाएँ (संवेदी-गामक, पूर्व-संक्रियात्मक, मूर्त संक्रियात्मक, औपचारिक संक्रियात्मक) किस मनोवैज्ञानिक ने दीं?"
+     },
+     "o": {
+      "en": [
+       "Lev Vygotsky",
+       "Jean Piaget",
+       "B. F. Skinner",
+       "Lawrence Kohlberg"
+      ],
+      "hi": [
+       "लेव वाइगोत्स्की",
+       "जीन पियाजे",
+       "बी. एफ. स्किनर",
+       "लॉरेंस कोहलबर्ग"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "These four stages belong to Jean Piaget's theory.",
+      "hi": "ये चार अवस्थाएँ जीन पियाजे के सिद्धांत की हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Vygotsky's \"Zone of Proximal Development\" is the gap between:",
+      "hi": "वाइगोत्स्की का \"समीपस्थ विकास का क्षेत्र\" किसके बीच का अंतर है?"
+     },
+     "o": {
+      "en": [
+       "What a child knows and does not know",
+       "What a child can do alone and with guidance",
+       "Age and grade of the child",
+       "Home and school learning"
+      ],
+      "hi": [
+       "बच्चा क्या जानता है और क्या नहीं",
+       "बच्चा अकेले क्या कर सकता है और मार्गदर्शन से क्या",
+       "बच्चे की आयु और कक्षा",
+       "घर और विद्यालय का सीखना"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "ZPD is the distance between independent performance and performance with help from a more capable person.",
+      "hi": "ZPD अकेले किए गए कार्य और सक्षम व्यक्ति की सहायता से किए गए कार्य के बीच की दूरी है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Inclusive education means:",
+      "hi": "समावेशी शिक्षा का अर्थ है:"
+     },
+     "o": {
+      "en": [
+       "Separate schools for children with disabilities",
+       "Educating all children together in regular classrooms",
+       "Teaching only gifted children",
+       "Home schooling"
+      ],
+      "hi": [
+       "दिव्यांग बच्चों के लिए अलग विद्यालय",
+       "सभी बच्चों को सामान्य कक्षा में साथ पढ़ाना",
+       "केवल प्रतिभाशाली बच्चों को पढ़ाना",
+       "घर पर शिक्षा"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Inclusive education brings learners with diverse needs into the same classroom with support.",
+      "hi": "समावेशी शिक्षा में विविध आवश्यकताओं वाले शिक्षार्थी सहायता के साथ एक ही कक्षा में पढ़ते हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Assessment carried out during the learning process to improve teaching is called:",
+      "hi": "सीखने की प्रक्रिया के दौरान शिक्षण सुधारने के लिए किया गया मूल्यांकन कहलाता है:"
+     },
+     "o": {
+      "en": [
+       "Summative assessment",
+       "Formative assessment",
+       "Placement test",
+       "Entrance test"
+      ],
+      "hi": [
+       "योगात्मक मूल्यांकन",
+       "रचनात्मक मूल्यांकन",
+       "स्थान निर्धारण परीक्षा",
+       "प्रवेश परीक्षा"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Formative assessment gives ongoing feedback during learning.",
+      "hi": "रचनात्मक मूल्यांकन सीखने के दौरान लगातार प्रतिपुष्टि देता है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hindi",
+   "name": {
+    "en": "Language: Hindi",
+    "hi": "भाषा: हिंदी"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "\"सूर्य\" का पर्यायवाची शब्द है:",
+      "hi": "\"सूर्य\" का पर्यायवाची शब्द है:"
+     },
+     "o": {
+      "en": [
+       "दिनकर",
+       "शशि",
+       "जलद",
+       "पवन"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "दिनकर, भानु और रवि सूर्य के पर्यायवाची हैं।",
+      "hi": "दिनकर, भानु और रवि सूर्य के पर्यायवाची हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "\"उत्थान\" का विलोम शब्द है:",
+      "hi": "\"उत्थान\" का विलोम शब्द है:"
+     },
+     "o": {
+      "en": [
+       "उन्नति",
+       "पतन",
+       "विकास",
+       "प्रगति"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "उत्थान का विलोम पतन है।",
+      "hi": "उत्थान का विलोम पतन है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maths",
+   "name": {
+    "en": "Mathematics",
+    "hi": "गणित"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "The place value of 5 in 3,456 is:",
+      "hi": "3,456 में 5 का स्थानीय मान है:"
+     },
+     "o": {
+      "en": [
+       "5",
+       "50",
+       "500",
+       "5000"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "5 is in the tens place, so its place value is 50.",
+      "hi": "5 दहाई के स्थान पर है, इसलिए इसका स्थानीय मान 50 है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which shape is a football closest to?",
+      "hi": "फुटबॉल किस आकृति के सबसे निकट है?"
+     },
+     "o": {
+      "en": [
+       "Cube",
+       "Cylinder",
+       "Sphere",
+       "Cone"
+      ],
+      "hi": [
+       "घन",
+       "बेलन",
+       "गोला",
+       "शंकु"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "A football is round in all directions, like a sphere.",
+      "hi": "फुटबॉल सभी दिशाओं में गोल होती है, यानी गोले जैसी।"
+     }
+    },
+    {
+     "q": {
+      "en": "1/2 + 1/4 =",
+      "hi": "1/2 + 1/4 ="
+     },
+     "o": {
+      "en": [
+       "2/6",
+       "3/4",
+       "1/6",
+       "2/4"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "1/2 = 2/4, so 2/4 + 1/4 = 3/4.",
+      "hi": "1/2 = 2/4, इसलिए 2/4 + 1/4 = 3/4।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "evs",
+   "name": {
+    "en": "Environmental Studies",
+    "hi": "पर्यावरण अध्ययन"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Which part of a plant makes food by photosynthesis?",
+      "hi": "पौधे का कौन-सा भाग प्रकाश संश्लेषण से भोजन बनाता है?"
+     },
+     "o": {
+      "en": [
+       "Root",
+       "Leaf",
+       "Stem",
+       "Flower"
+      ],
+      "hi": [
+       "जड़",
+       "पत्ती",
+       "तना",
+       "फूल"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Leaves contain chlorophyll and make food using sunlight.",
+      "hi": "पत्तियों में क्लोरोफिल होता है और वे सूर्य के प्रकाश से भोजन बनाती हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which of these is a good source of Vitamin C?",
+      "hi": "इनमें से विटामिन C का अच्छा स्रोत कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "Milk",
+       "Orange",
+       "Rice",
+       "Egg"
+      ],
+      "hi": [
+       "दूध",
+       "संतरा",
+       "चावल",
+       "अंडा"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Citrus fruits such as oranges are rich in Vitamin C.",
+      "hi": "संतरे जैसे खट्टे फल विटामिन C से भरपूर होते हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Water changes into vapour by the process of:",
+      "hi": "जल वाष्प में किस प्रक्रिया से बदलता है?"
+     },
+     "o": {
+      "en": [
+       "Condensation",
+       "Evaporation",
+       "Freezing",
+       "Melting"
+      ],
+      "hi": [
+       "संघनन",
+       "वाष्पीकरण",
+       "जमना",
+       "पिघलना"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Liquid water turning into vapour is evaporation.",
+      "hi": "द्रव जल का वाष्प बनना वाष्पीकरण है।"
+     }
+    }
+   ]
+  }
+ ]
+}

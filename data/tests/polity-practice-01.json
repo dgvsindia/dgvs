@@ -1,0 +1,276 @@
+{
+ "id": "polity-practice-01",
+ "title": {
+  "en": "Indian Polity Practice Test 1",
+  "hi": "भारतीय राजव्यवस्था अभ्यास टेस्ट 1"
+ },
+ "meta": {
+  "cat": "other",
+  "exam": "General Studies",
+  "examId": "",
+  "type": "practice",
+  "free": true,
+  "level": "Practice"
+ },
+ "duration": 10,
+ "sectionwise": false,
+ "marking": {
+  "correct": 1,
+  "wrong": 0.25
+ },
+ "sections": [
+  {
+   "id": "polity",
+   "name": {
+    "en": "Indian Polity",
+    "hi": "भारतीय राजव्यवस्था"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "The words \"Socialist\" and \"Secular\" were added to the Preamble by which Amendment?",
+      "hi": "प्रस्तावना में \"समाजवादी\" और \"पंथनिरपेक्ष\" शब्द किस संशोधन से जोड़े गए?"
+     },
+     "o": {
+      "en": [
+       "24th",
+       "42nd",
+       "44th",
+       "52nd"
+      ],
+      "hi": [
+       "24वाँ",
+       "42वाँ",
+       "44वाँ",
+       "52वाँ"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The 42nd Amendment (1976) added these words along with \"Integrity\".",
+      "hi": "42वें संशोधन (1976) ने \"अखंडता\" के साथ ये शब्द जोड़े।"
+     }
+    },
+    {
+     "q": {
+      "en": "Article 21 of the Constitution deals with:",
+      "hi": "संविधान का अनुच्छेद 21 किससे संबंधित है?"
+     },
+     "o": {
+      "en": [
+       "Equality before law",
+       "Freedom of speech",
+       "Protection of life and personal liberty",
+       "Right against exploitation"
+      ],
+      "hi": [
+       "विधि के समक्ष समता",
+       "वाक् स्वतंत्रता",
+       "प्राण और दैहिक स्वतंत्रता का संरक्षण",
+       "शोषण के विरुद्ध अधिकार"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Article 21 protects life and personal liberty.",
+      "hi": "अनुच्छेद 21 प्राण और दैहिक स्वतंत्रता की रक्षा करता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "hi": "राज्यसभा का पदेन सभापति कौन होता है?"
+     },
+     "o": {
+      "en": [
+       "President",
+       "Prime Minister",
+       "Vice-President",
+       "Speaker"
+      ],
+      "hi": [
+       "राष्ट्रपति",
+       "प्रधानमंत्री",
+       "उपराष्ट्रपति",
+       "लोकसभा अध्यक्ष"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "The Vice-President is the ex-officio Chairman of the Rajya Sabha.",
+      "hi": "उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "The minimum age to be elected to the Lok Sabha is:",
+      "hi": "लोकसभा के लिए निर्वाचित होने की न्यूनतम आयु है:"
+     },
+     "o": {
+      "en": [
+       "21 years",
+       "25 years",
+       "30 years",
+       "35 years"
+      ],
+      "hi": [
+       "21 वर्ष",
+       "25 वर्ष",
+       "30 वर्ष",
+       "35 वर्ष"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "A candidate must be at least 25 years old for the Lok Sabha.",
+      "hi": "लोकसभा के लिए उम्मीदवार की आयु कम से कम 25 वर्ष होनी चाहिए।"
+     }
+    },
+    {
+     "q": {
+      "en": "A Money Bill can be introduced only in:",
+      "hi": "धन विधेयक केवल कहाँ प्रस्तुत किया जा सकता है?"
+     },
+     "o": {
+      "en": [
+       "Rajya Sabha",
+       "Lok Sabha",
+       "Either House",
+       "Joint sitting"
+      ],
+      "hi": [
+       "राज्यसभा",
+       "लोकसभा",
+       "किसी भी सदन में",
+       "संयुक्त बैठक"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Under Article 110 and 117, a Money Bill is introduced only in the Lok Sabha.",
+      "hi": "अनुच्छेद 110 और 117 के अनुसार धन विधेयक केवल लोकसभा में प्रस्तुत होता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Fundamental Duties were added on the recommendation of which committee?",
+      "hi": "मौलिक कर्तव्य किस समिति की सिफारिश पर जोड़े गए?"
+     },
+     "o": {
+      "en": [
+       "Sarkaria Committee",
+       "Swaran Singh Committee",
+       "Balwant Rai Mehta Committee",
+       "Mandal Commission"
+      ],
+      "hi": [
+       "सरकारिया समिति",
+       "स्वर्ण सिंह समिति",
+       "बलवंत राय मेहता समिति",
+       "मंडल आयोग"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The Swaran Singh Committee recommended them; they were added by the 42nd Amendment.",
+      "hi": "स्वर्ण सिंह समिति ने इनकी सिफारिश की; इन्हें 42वें संशोधन से जोड़ा गया।"
+     }
+    },
+    {
+     "q": {
+      "en": "The President of India is elected by:",
+      "hi": "भारत के राष्ट्रपति का चुनाव कौन करता है?"
+     },
+     "o": {
+      "en": [
+       "Direct vote of the people",
+       "An electoral college",
+       "Lok Sabha only",
+       "Supreme Court"
+      ],
+      "hi": [
+       "जनता के प्रत्यक्ष मत से",
+       "निर्वाचक मंडल",
+       "केवल लोकसभा",
+       "सर्वोच्च न्यायालय"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "An electoral college of elected members of Parliament and state legislative assemblies elects the President.",
+      "hi": "संसद और राज्य विधानसभाओं के निर्वाचित सदस्यों का निर्वाचक मंडल राष्ट्रपति को चुनता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "The Right to Education is provided under Article:",
+      "hi": "शिक्षा का अधिकार किस अनुच्छेद में दिया गया है?"
+     },
+     "o": {
+      "en": [
+       "19A",
+       "21A",
+       "24",
+       "45A"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Article 21A, inserted by the 86th Amendment (2002).",
+      "hi": "अनुच्छेद 21A, जिसे 86वें संशोधन (2002) से जोड़ा गया।"
+     }
+    },
+    {
+     "q": {
+      "en": "How many Fundamental Rights are there in the Constitution at present?",
+      "hi": "वर्तमान में संविधान में कितने मौलिक अधिकार हैं?"
+     },
+     "o": {
+      "en": [
+       "Five",
+       "Six",
+       "Seven",
+       "Eight"
+      ],
+      "hi": [
+       "पाँच",
+       "छह",
+       "सात",
+       "आठ"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "There are six; the Right to Property was removed by the 44th Amendment.",
+      "hi": "छह हैं; संपत्ति का अधिकार 44वें संशोधन से हटा दिया गया।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which Article empowers the President to declare a National Emergency?",
+      "hi": "राष्ट्रपति को राष्ट्रीय आपातकाल घोषित करने की शक्ति किस अनुच्छेद से मिलती है?"
+     },
+     "o": {
+      "en": [
+       "Article 352",
+       "Article 356",
+       "Article 360",
+       "Article 370"
+      ],
+      "hi": [
+       "अनुच्छेद 352",
+       "अनुच्छेद 356",
+       "अनुच्छेद 360",
+       "अनुच्छेद 370"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Article 352 covers National Emergency; 356 is President's Rule and 360 Financial Emergency.",
+      "hi": "अनुच्छेद 352 राष्ट्रीय आपातकाल है; 356 राष्ट्रपति शासन और 360 वित्तीय आपातकाल।"
+     }
+    }
+   ]
+  }
+ ]
+}

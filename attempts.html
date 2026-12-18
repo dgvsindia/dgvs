@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My attempts - GS Mock Test</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+  <div class="wrap">
+    <div class="page-head"><h1 data-i18n="att_h"></h1><p data-i18n="att_p"></p></div>
+    <div id="list" style="margin-top:22px"></div>
+    <div style="margin-top:22px"><button class="btn ghost small" id="clear" type="button" data-i18n="clear_all" hidden></button></div>
+  </div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/strings2.js"></script>
+<script src="assets/js/ui.js"></script>
+<script>
+(function () {
+  var G = window.GS;
+  function render() {
+    var l = G.attempts.list(), box = document.getElementById('list'), clr = document.getElementById('clear');
+    clr.hidden = !l.length;
+    if (!l.length) {
+      box.innerHTML = '<div class="empty"><h2>' + G.t('att_empty_h') + '</h2><p>' + G.t('att_empty_p') + '</p><a class="btn" href="tests.html">' + G.t('att_empty_cta') + '</a></div>';
+      return;
+    }
+    box.innerHTML = '<div class="tlist">' + l.map(function (a) {
+      return '<div class="arow"><div><div class="t-title">' + G.esc(G.pick(a.title)) + '</div><div class="t-meta"><span>' + G.esc(a.exam || '') + '</span><span>' + G.fmtDate(a.date) + '</span></div></div>' +
+        '<div class="a-score">' + G.num(a.result.score) + ' / ' + G.num(a.result.max) + '</div>' +
+        '<div class="a-hide">' + G.t('accuracy') + ' ' + a.result.accuracy + '%</div>' +
+        '<div class="t-act"><a class="btn small ghost" href="result.html?a=' + encodeURIComponent(a.id) + '">' + G.t('view_result') + '</a></div></div>';
+    }).join('') + '</div>';
+  }
+  G.chrome('attempts');
+  render();
+  document.addEventListener('gs:lang', render);
+  document.getElementById('clear').addEventListener('click', function () { if (confirm(G.t('clear_confirm'))) { G.attempts.clear(); render(); } });
+})();
+</script>
+</body>
+</html>

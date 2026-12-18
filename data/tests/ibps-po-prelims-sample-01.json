@@ -1,0 +1,293 @@
+{
+ "id": "ibps-po-prelims-sample-01",
+ "title": {
+  "en": "IBPS PO Prelims Style Mock Test 1",
+  "hi": "आईबीपीएस पीओ प्रारंभिक शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "banking",
+  "exam": "IBPS PO",
+  "examId": "ibps-po",
+  "type": "sectional",
+  "free": true,
+  "level": "Sample"
+ },
+ "duration": 12,
+ "sectionwise": true,
+ "marking": {
+  "correct": 1,
+  "wrong": 0.25
+ },
+ "sections": [
+  {
+   "id": "english",
+   "name": {
+    "en": "English Language",
+    "hi": "अंग्रेज़ी भाषा"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Neither the manager nor the employees ____ present at the meeting.",
+      "hi": "रिक्त स्थान भरिए: Neither the manager nor the employees ____ present at the meeting."
+     },
+     "o": {
+      "en": [
+       "was",
+       "were",
+       "is",
+       "has been"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "With \"neither ... nor\" the verb agrees with the nearer subject, \"employees\" (plural), so \"were\" is correct.",
+      "hi": "\"neither ... nor\" में क्रिया निकटतम कर्ता \"employees\" (बहुवचन) के अनुसार आती है, इसलिए \"were\" सही है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Select the word closest in meaning to ABUNDANT.",
+      "hi": "ABUNDANT का सबसे निकट अर्थ वाला शब्द चुनिए।"
+     },
+     "o": {
+      "en": [
+       "Scarce",
+       "Plentiful",
+       "Rare",
+       "Limited"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Abundant means existing in large quantities, which is plentiful.",
+      "hi": "Abundant का अर्थ है बहुत मात्रा में उपलब्ध, यानी plentiful।"
+     }
+    },
+    {
+     "q": {
+      "en": "Select the word opposite in meaning to ANCIENT.",
+      "hi": "ANCIENT का विलोम शब्द चुनिए।"
+     },
+     "o": {
+      "en": [
+       "Modern",
+       "Old",
+       "Historic",
+       "Archaic"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Ancient means very old; its opposite is modern.",
+      "hi": "Ancient का अर्थ बहुत पुराना है; इसका विलोम modern है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Fill in the blank: He is senior ____ me by two years.",
+      "hi": "रिक्त स्थान भरिए: He is senior ____ me by two years."
+     },
+     "o": {
+      "en": [
+       "than",
+       "from",
+       "to",
+       "over"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "\"Senior\", \"junior\", \"superior\" and \"inferior\" take \"to\", not \"than\".",
+      "hi": "\"Senior\", \"junior\", \"superior\" और \"inferior\" के साथ \"to\" आता है, \"than\" नहीं।"
+     }
+    }
+   ],
+   "minutes": 4
+  },
+  {
+   "id": "quant",
+   "name": {
+    "en": "Quantitative Aptitude",
+    "hi": "संख्यात्मक अभिक्षमता"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is 15% of 480?",
+      "hi": "480 का 15% कितना होता है?"
+     },
+     "o": {
+      "en": [
+       "62",
+       "68",
+       "72",
+       "78"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "480 × 15/100 = 72.",
+      "hi": "480 × 15/100 = 72।"
+     }
+    },
+    {
+     "q": {
+      "en": "A train 120 m long crosses a pole in 6 seconds. Its speed in km/h is:",
+      "hi": "120 मीटर लंबी एक ट्रेन एक खंभे को 6 सेकंड में पार करती है। इसकी चाल km/h में है:"
+     },
+     "o": {
+      "en": [
+       "60",
+       "66",
+       "72",
+       "80"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Speed = 120/6 = 20 m/s = 20 × 18/5 = 72 km/h.",
+      "hi": "चाल = 120/6 = 20 मी/से = 20 × 18/5 = 72 किमी/घं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Find the simple interest on ₹5000 at 8% per annum for 3 years.",
+      "hi": "₹5000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
+     },
+     "o": {
+      "en": [
+       "₹1000",
+       "₹1200",
+       "₹1400",
+       "₹1500"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "SI = 5000 × 8 × 3 / 100 = ₹1200.",
+      "hi": "साधारण ब्याज = 5000 × 8 × 3 / 100 = ₹1200।"
+     }
+    },
+    {
+     "q": {
+      "en": "The average of 5 numbers is 24. If one number, 14, is removed, the average of the remaining numbers is:",
+      "hi": "5 संख्याओं का औसत 24 है। एक संख्या 14 हटाने पर शेष संख्याओं का औसत होगा:"
+     },
+     "o": {
+      "en": [
+       "25",
+       "26",
+       "26.5",
+       "27"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Total = 120. After removing 14 the total is 106, and 106/4 = 26.5.",
+      "hi": "कुल योग = 120। 14 हटाने पर 106 बचता है, और 106/4 = 26.5।"
+     }
+    }
+   ],
+   "minutes": 4
+  },
+  {
+   "id": "reasoning",
+   "name": {
+    "en": "Reasoning Ability",
+    "hi": "तर्कशक्ति"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Find the next number: 3, 6, 12, 24, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए: 3, 6, 12, 24, ?"
+     },
+     "o": {
+      "en": [
+       "36",
+       "42",
+       "48",
+       "54"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Each term is double the previous one, so the next is 48.",
+      "hi": "हर पद पिछले पद का दुगना है, इसलिए अगला पद 48 है।"
+     }
+    },
+    {
+     "q": {
+      "en": "If CAT is coded as DBU, how is DOG coded?",
+      "hi": "यदि CAT को DBU लिखा जाता है, तो DOG को कैसे लिखा जाएगा?"
+     },
+     "o": {
+      "en": [
+       "EPH",
+       "EOH",
+       "DPH",
+       "EPG"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Each letter moves one step forward: D→E, O→P, G→H, giving EPH.",
+      "hi": "हर अक्षर एक स्थान आगे बढ़ता है: D→E, O→P, G→H, अतः EPH।"
+     }
+    },
+    {
+     "q": {
+      "en": "Pointing to a man, Rita says, \"He is the son of my mother's only brother.\" How is the man related to Rita?",
+      "hi": "एक आदमी की ओर इशारा करके रीता कहती है, \"वह मेरी माँ के इकलौते भाई का बेटा है।\" वह आदमी रीता का क्या लगता है?"
+     },
+     "o": {
+      "en": [
+       "Brother",
+       "Cousin",
+       "Uncle",
+       "Nephew"
+      ],
+      "hi": [
+       "भाई",
+       "चचेरा/ममेरा भाई",
+       "चाचा/मामा",
+       "भतीजा/भांजा"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Mother's brother is Rita's maternal uncle, so his son is her cousin.",
+      "hi": "माँ का भाई रीता का मामा है, इसलिए उसका बेटा रीता का ममेरा भाई है।"
+     }
+    },
+    {
+     "q": {
+      "en": "A person walks 5 km north, then 5 km east, then 5 km south. How far and in which direction is he from the starting point?",
+      "hi": "एक व्यक्ति 5 किमी उत्तर, फिर 5 किमी पूर्व, फिर 5 किमी दक्षिण चलता है। वह प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?"
+     },
+     "o": {
+      "en": [
+       "5 km east",
+       "10 km east",
+       "5 km west",
+       "At the starting point"
+      ],
+      "hi": [
+       "5 किमी पूर्व",
+       "10 किमी पूर्व",
+       "5 किमी पश्चिम",
+       "प्रारंभिक बिंदु पर"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "The north and south legs cancel out, leaving 5 km east.",
+      "hi": "उत्तर और दक्षिण की दूरियाँ कट जाती हैं, इसलिए वह 5 किमी पूर्व में है।"
+     }
+    }
+   ],
+   "minutes": 4
+  }
+ ]
+}

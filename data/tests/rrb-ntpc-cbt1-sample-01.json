@@ -1,0 +1,302 @@
+{
+ "id": "rrb-ntpc-cbt1-sample-01",
+ "title": {
+  "en": "RRB NTPC CBT-1 Style Mock Test 1",
+  "hi": "आरआरबी एनटीपीसी सीबीटी-1 शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "railway",
+  "exam": "RRB NTPC",
+  "examId": "rrb-ntpc-grad",
+  "type": "full",
+  "free": true,
+  "level": "Sample"
+ },
+ "duration": 15,
+ "sectionwise": false,
+ "marking": {
+  "correct": 1,
+  "wrong": 0.33
+ },
+ "sections": [
+  {
+   "id": "ga",
+   "name": {
+    "en": "General Awareness",
+    "hi": "सामान्य जागरूकता"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Who chaired the Drafting Committee of the Constitution of India?",
+      "hi": "भारतीय संविधान की प्रारूप समिति के अध्यक्ष कौन थे?"
+     },
+     "o": {
+      "en": [
+       "Dr. Rajendra Prasad",
+       "B. R. Ambedkar",
+       "Jawaharlal Nehru",
+       "Sardar Patel"
+      ],
+      "hi": [
+       "डॉ. राजेंद्र प्रसाद",
+       "बी. आर. अंबेडकर",
+       "जवाहरलाल नेहरू",
+       "सरदार पटेल"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Dr. B. R. Ambedkar chaired the Drafting Committee.",
+      "hi": "डॉ. बी. आर. अंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which gas is the most abundant in the Earth's atmosphere?",
+      "hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन-सी गैस है?"
+     },
+     "o": {
+      "en": [
+       "Oxygen",
+       "Nitrogen",
+       "Carbon dioxide",
+       "Argon"
+      ],
+      "hi": [
+       "ऑक्सीजन",
+       "नाइट्रोजन",
+       "कार्बन डाइऑक्साइड",
+       "आर्गन"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Nitrogen makes up about 78% of the atmosphere.",
+      "hi": "वायुमंडल में लगभग 78% नाइट्रोजन है।"
+     }
+    },
+    {
+     "q": {
+      "en": "The first passenger train in India ran between Bombay and Thane in the year:",
+      "hi": "भारत में पहली यात्री रेलगाड़ी बंबई और थाने के बीच किस वर्ष चली?"
+     },
+     "o": {
+      "en": [
+       "1825",
+       "1853",
+       "1875",
+       "1900"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The first passenger train ran on 16 April 1853.",
+      "hi": "पहली यात्री ट्रेन 16 अप्रैल 1853 को चली।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which Indian state has the longest mainland coastline?",
+      "hi": "किस भारतीय राज्य की मुख्य भूमि की तटरेखा सबसे लंबी है?"
+     },
+     "o": {
+      "en": [
+       "Tamil Nadu",
+       "Maharashtra",
+       "Gujarat",
+       "Andhra Pradesh"
+      ],
+      "hi": [
+       "तमिलनाडु",
+       "महाराष्ट्र",
+       "गुजरात",
+       "आंध्र प्रदेश"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Gujarat has the longest coastline among Indian states.",
+      "hi": "भारतीय राज्यों में गुजरात की तटरेखा सबसे लंबी है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maths",
+   "name": {
+    "en": "Mathematics",
+    "hi": "गणित"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "The LCM of 12 and 18 is:",
+      "hi": "12 और 18 का ल.स.प. है:"
+     },
+     "o": {
+      "en": [
+       "6",
+       "36",
+       "54",
+       "72"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "12 = 2²×3 and 18 = 2×3², so LCM = 2²×3² = 36.",
+      "hi": "12 = 2²×3 और 18 = 2×3², इसलिए ल.स.प. = 36।"
+     }
+    },
+    {
+     "q": {
+      "en": "Find 25% of 200 + 10% of 300.",
+      "hi": "200 का 25% + 300 का 10% ज्ञात कीजिए।"
+     },
+     "o": {
+      "en": [
+       "70",
+       "80",
+       "90",
+       "100"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "50 + 30 = 80.",
+      "hi": "50 + 30 = 80।"
+     }
+    },
+    {
+     "q": {
+      "en": "An article bought for ₹400 is sold for ₹500. The profit percent is:",
+      "hi": "₹400 में खरीदी वस्तु ₹500 में बेची गई। लाभ प्रतिशत है:"
+     },
+     "o": {
+      "en": [
+       "20%",
+       "25%",
+       "30%",
+       "35%"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Profit = 100; 100/400 × 100 = 25%.",
+      "hi": "लाभ = 100; 100/400 × 100 = 25%।"
+     }
+    },
+    {
+     "q": {
+      "en": "If 3x + 5 = 20, then x =",
+      "hi": "यदि 3x + 5 = 20, तो x ="
+     },
+     "o": {
+      "en": [
+       "3",
+       "4",
+       "5",
+       "6"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "3x = 15, so x = 5.",
+      "hi": "3x = 15, अतः x = 5।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reasoning",
+   "name": {
+    "en": "General Intelligence & Reasoning",
+    "hi": "सामान्य बुद्धि एवं तर्कशक्ति"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Find the odd one out: 8, 27, 64, 100",
+      "hi": "विषम चुनिए: 8, 27, 64, 100"
+     },
+     "o": {
+      "en": [
+       "8",
+       "27",
+       "64",
+       "100"
+      ]
+     },
+     "a": 3,
+     "e": {
+      "en": "8, 27 and 64 are perfect cubes; 100 is not.",
+      "hi": "8, 27 और 64 पूर्ण घन हैं; 100 नहीं है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Find the next number: 5, 10, 20, 40, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए: 5, 10, 20, 40, ?"
+     },
+     "o": {
+      "en": [
+       "60",
+       "70",
+       "80",
+       "100"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Each term doubles, so 80.",
+      "hi": "हर पद दुगना होता है, इसलिए 80।"
+     }
+    },
+    {
+     "q": {
+      "en": "Doctor : Hospital :: Teacher : ?",
+      "hi": "डॉक्टर : अस्पताल :: शिक्षक : ?"
+     },
+     "o": {
+      "en": [
+       "Student",
+       "School",
+       "Book",
+       "Class"
+      ],
+      "hi": [
+       "विद्यार्थी",
+       "विद्यालय",
+       "पुस्तक",
+       "कक्षा"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "A doctor works in a hospital; a teacher works in a school.",
+      "hi": "डॉक्टर अस्पताल में काम करता है; शिक्षक विद्यालय में।"
+     }
+    },
+    {
+     "q": {
+      "en": "If A = 1, B = 2, C = 3 and so on, the value of CAB is:",
+      "hi": "यदि A = 1, B = 2, C = 3 आदि हैं, तो CAB का मान है:"
+     },
+     "o": {
+      "en": [
+       "5",
+       "6",
+       "7",
+       "8"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "C + A + B = 3 + 1 + 2 = 6.",
+      "hi": "C + A + B = 3 + 1 + 2 = 6।"
+     }
+    }
+   ]
+  }
+ ]
+}

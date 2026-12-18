@@ -1,0 +1,264 @@
+{
+ "id": "science-practice-01",
+ "title": {
+  "en": "General Science Practice Test 1",
+  "hi": "सामान्य विज्ञान अभ्यास टेस्ट 1"
+ },
+ "meta": {
+  "cat": "other",
+  "exam": "General Studies",
+  "examId": "",
+  "type": "practice",
+  "free": true,
+  "level": "Practice"
+ },
+ "duration": 10,
+ "sectionwise": false,
+ "marking": {
+  "correct": 1,
+  "wrong": 0.25
+ },
+ "sections": [
+  {
+   "id": "science",
+   "name": {
+    "en": "General Science",
+    "hi": "सामान्य विज्ञान"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "The chemical symbol of gold is:",
+      "hi": "सोने का रासायनिक संकेत है:"
+     },
+     "o": {
+      "en": [
+       "Ag",
+       "Au",
+       "Gd",
+       "Go"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Au comes from the Latin \"aurum\".",
+      "hi": "Au लैटिन शब्द \"aurum\" से आया है।"
+     }
+    },
+    {
+     "q": {
+      "en": "The SI unit of force is:",
+      "hi": "बल का SI मात्रक है:"
+     },
+     "o": {
+      "en": [
+       "Joule",
+       "Newton",
+       "Pascal",
+       "Watt"
+      ],
+      "hi": [
+       "जूल",
+       "न्यूटन",
+       "पास्कल",
+       "वाट"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Force is measured in newtons.",
+      "hi": "बल को न्यूटन में मापा जाता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Deficiency of which vitamin causes scurvy?",
+      "hi": "किस विटामिन की कमी से स्कर्वी रोग होता है?"
+     },
+     "o": {
+      "en": [
+       "Vitamin A",
+       "Vitamin B1",
+       "Vitamin C",
+       "Vitamin D"
+      ],
+      "hi": [
+       "विटामिन A",
+       "विटामिन B1",
+       "विटामिन C",
+       "विटामिन D"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Lack of Vitamin C causes scurvy.",
+      "hi": "विटामिन C की कमी से स्कर्वी होता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which organelle is called the powerhouse of the cell?",
+      "hi": "कोशिका का ऊर्जा गृह किस अंगक को कहते हैं?"
+     },
+     "o": {
+      "en": [
+       "Nucleus",
+       "Mitochondria",
+       "Ribosome",
+       "Golgi body"
+      ],
+      "hi": [
+       "केंद्रक",
+       "माइटोकॉन्ड्रिया",
+       "राइबोसोम",
+       "गॉल्जी काय"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Mitochondria produce most of the cell's ATP.",
+      "hi": "माइटोकॉन्ड्रिया कोशिका का अधिकांश ATP बनाते हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "The pH of pure water at 25°C is:",
+      "hi": "25°C पर शुद्ध जल का pH है:"
+     },
+     "o": {
+      "en": [
+       "0",
+       "5",
+       "7",
+       "14"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Pure water is neutral with pH 7.",
+      "hi": "शुद्ध जल उदासीन होता है और उसका pH 7 है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which gas is released during photosynthesis?",
+      "hi": "प्रकाश संश्लेषण में कौन-सी गैस निकलती है?"
+     },
+     "o": {
+      "en": [
+       "Carbon dioxide",
+       "Oxygen",
+       "Nitrogen",
+       "Hydrogen"
+      ],
+      "hi": [
+       "कार्बन डाइऑक्साइड",
+       "ऑक्सीजन",
+       "नाइट्रोजन",
+       "हाइड्रोजन"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Plants release oxygen as a by-product.",
+      "hi": "पौधे उप-उत्पाद के रूप में ऑक्सीजन छोड़ते हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "The speed of light in vacuum is approximately:",
+      "hi": "निर्वात में प्रकाश की चाल लगभग है:"
+     },
+     "o": {
+      "en": [
+       "3 × 10⁶ m/s",
+       "3 × 10⁸ m/s",
+       "3 × 10¹⁰ m/s",
+       "3 × 10⁵ m/s"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "About 3 × 10⁸ metres per second.",
+      "hi": "लगभग 3 × 10⁸ मीटर प्रति सेकंड।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which blood group is the universal donor?",
+      "hi": "सार्वभौमिक दाता रक्त समूह कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "AB positive",
+       "O negative",
+       "A positive",
+       "B negative"
+      ],
+      "hi": [
+       "AB धनात्मक",
+       "O ऋणात्मक",
+       "A धनात्मक",
+       "B ऋणात्मक"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "O negative red cells can be given to patients of any blood group.",
+      "hi": "O ऋणात्मक की लाल रक्त कोशिकाएँ किसी भी रक्त समूह के रोगी को दी जा सकती हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which planet is known as the Red Planet?",
+      "hi": "किस ग्रह को लाल ग्रह कहा जाता है?"
+     },
+     "o": {
+      "en": [
+       "Venus",
+       "Mars",
+       "Jupiter",
+       "Mercury"
+      ],
+      "hi": [
+       "शुक्र",
+       "मंगल",
+       "बृहस्पति",
+       "बुध"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Iron oxide on its surface gives Mars a red colour.",
+      "hi": "सतह पर आयरन ऑक्साइड के कारण मंगल लाल दिखता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "The SI unit of electric current is:",
+      "hi": "विद्युत धारा का SI मात्रक है:"
+     },
+     "o": {
+      "en": [
+       "Volt",
+       "Ohm",
+       "Ampere",
+       "Coulomb"
+      ],
+      "hi": [
+       "वोल्ट",
+       "ओम",
+       "एम्पियर",
+       "कूलॉम"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Current is measured in amperes.",
+      "hi": "धारा को एम्पियर में मापा जाता है।"
+     }
+    }
+   ]
+  }
+ ]
+}

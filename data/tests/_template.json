@@ -1,0 +1,22 @@
+{
+ "id": "exam-name-test-02",
+ "title": { "en": "Exam Name Mock Test 2", "hi": "परीक्षा का नाम मॉक टेस्ट 2" },
+ "meta": { "cat": "ssc", "exam": "SSC CGL", "type": "full", "free": true, "level": "Mock" },
+ "duration": 60,
+ "sectionwise": false,
+ "marking": { "correct": 2, "wrong": 0.5 },
+ "sections": [
+  {
+   "id": "section-one",
+   "name": { "en": "Section name", "hi": "सेक्शन का नाम" },
+   "questions": [
+    {
+     "q": { "en": "Question text in English", "hi": "प्रश्न हिंदी में" },
+     "o": { "en": ["Option A", "Option B", "Option C", "Option D"], "hi": ["विकल्प A", "विकल्प B", "विकल्प C", "विकल्प D"] },
+     "a": 0,
+     "e": { "en": "Why option A is correct.", "hi": "विकल्प A क्यों सही है।" }
+    }
+   ]
+  }
+ ]
+}

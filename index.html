@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GS Mock Test - Free mock tests for every government exam</title>
+<meta name="description" content="Free mock tests for SSC, UPSC, Banking, Railway, Police and State PSC exams. Real CBT-style test screen with question palette, negative marking, section timers and full solutions. Hindi and English.">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:title" content="GS Mock Test - Free mock tests for Indian government exams">
+<meta property="og:description" content="Practise on a real CBT-style test screen. Hindi and English, with full solutions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" data-i18n="hero_eyebrow"></span>
+        <h1 data-i18n-html="hero_h1"></h1>
+        <p class="lead" data-i18n="hero_p"></p>
+        <div class="hero-search"><input type="search" id="heroQ" autocomplete="off" data-i18n-ph="hero_search_ph" data-i18n-label="hero_search_ph"><div class="sugg" id="heroSugg" hidden></div></div>
+        <div class="hero-cta">
+          <a class="btn" id="heroStart" href="tests.html" data-i18n="hero_cta1"></a>
+          <a class="btn ghost" href="exams.html" data-i18n="hero_cta2"></a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div class="demo" id="demo" role="group" aria-labelledby="demoLabel">
+        <div class="demo-top"><span id="demoNo">Question 1</span><span>CBT</span></div>
+        <p class="demo-label" id="demoLabel" data-i18n="demo_label"></p>
+        <div class="demo-body">
+          <p class="demo-q" id="demoQ"></p>
+          <ul class="opts" id="demoOpts"></ul>
+        </div>
+        <div class="demo-actions">
+          <button type="button" class="mk" id="demoMark" data-i18n="btn_mark_next"></button>
+          <button type="button" id="demoClear" data-i18n="btn_clear"></button>
+          <button type="button" class="go" id="demoSave" data-i18n="btn_save_next"></button>
+        </div>
+        <div class="demo-pal" id="demoPal" aria-label="Question palette"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="exams">
+    <div class="wrap">
+      <div class="sec-head row"><div><h2 data-i18n="pick_exam_h"></h2><p data-i18n="pick_exam_p"></p></div><a href="exams.html" data-i18n="nav_allexams"></a></div>
+      <p class="notice" id="loadErr" hidden></p>
+      <div class="tabs" id="catTabs" role="tablist"></div>
+      <div class="egrid" id="examGrid"></div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="sec-head row"><h2 data-i18n="free_h"></h2><a href="tests.html" data-i18n="all_tests_link"></a></div>
+      <div class="cards" id="latest"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="pop_h"></h2></div>
+      <div class="egrid" id="popular"></div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="promo">
+        <a href="quiz.html"><b data-i18n="promo1_h"></b><span data-i18n="promo1_p"></span></a>
+        <a href="notes.html"><b data-i18n="promo2_h"></b><span data-i18n="promo2_p"></span></a>
+        <a href="attempts.html"><b data-i18n="promo3_h"></b><span data-i18n="promo3_p"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="how_h"></h2></div>
+      <ol class="steps">
+        <li><h3 data-i18n="how1_h"></h3><p data-i18n="how1_p"></p></li>
+        <li><h3 data-i18n="how2_h"></h3><p data-i18n="how2_p"></p></li>
+        <li><h3 data-i18n="how3_h"></h3><p data-i18n="how3_p"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="feat_h"></h2></div>
+      <dl class="feats">
+        <div><dt data-i18n="f1_h"></dt><dd data-i18n="f1_p"></dd></div>
+        <div><dt data-i18n="f2_h"></dt><dd data-i18n="f2_p"></dd></div>
+        <div><dt data-i18n="f3_h"></dt><dd data-i18n="f3_p"></dd></div>
+        <div><dt data-i18n="f4_h"></dt><dd data-i18n="f4_p"></dd></div>
+        <div><dt data-i18n="f5_h"></dt><dd data-i18n="f5_p"></dd></div>
+        <div><dt data-i18n="f6_h"></dt><dd data-i18n="f6_p"></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="faq_h"></h2></div>
+      <div class="faq">
+        <details><summary data-i18n="faq1_q"></summary><p data-i18n="faq1_a"></p></details>
+        <details><summary data-i18n="faq2_q"></summary><p data-i18n="faq2_a"></p></details>
+        <details><summary data-i18n="faq3_q"></summary><p data-i18n="faq3_a"></p></details>
+        <details><summary data-i18n="faq4_q"></summary><p data-i18n="faq4_a"></p></details>
+        <details><summary data-i18n="faq5_q"></summary><p data-i18n="faq5_a"></p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<noscript><p style="padding:20px;text-align:center">Please turn on JavaScript to use GS Mock Test.</p></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/strings2.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

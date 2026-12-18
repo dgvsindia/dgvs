@@ -1,0 +1,483 @@
+{
+ "id": "ssc-cgl-tier1-sample-01",
+ "title": {
+  "en": "SSC CGL Tier-1 Style Mock Test 1",
+  "hi": "SSC CGL टियर-1 शैली मॉक टेस्ट 1"
+ },
+ "meta": {
+  "cat": "ssc",
+  "exam": "SSC CGL",
+  "type": "full",
+  "free": true,
+  "level": "Sample",
+  "examId": "ssc-cgl"
+ },
+ "duration": 20,
+ "sectionwise": false,
+ "marking": {
+  "correct": 2,
+  "wrong": 0.5
+ },
+ "sections": [
+  {
+   "id": "reasoning",
+   "name": {
+    "en": "General Intelligence & Reasoning",
+    "hi": "सामान्य बुद्धि एवं तर्कशक्ति"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+      "hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?"
+     },
+     "o": {
+      "en": [
+       "40",
+       "42",
+       "44",
+       "46"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The terms are 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42.",
+      "hi": "पद 1×2, 2×3, 3×4, 4×5, 5×6 हैं, इसलिए अगला पद 6×7 = 42 होगा।"
+     }
+    },
+    {
+     "q": {
+      "en": "Select the odd one out: Mango, Apple, Potato, Banana",
+      "hi": "विषम चुनिए: आम, सेब, आलू, केला"
+     },
+     "o": {
+      "en": [
+       "Mango",
+       "Apple",
+       "Potato",
+       "Banana"
+      ],
+      "hi": [
+       "आम",
+       "सेब",
+       "आलू",
+       "केला"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Potato is a vegetable; the others are fruits.",
+      "hi": "आलू एक सब्ज़ी है, बाकी सभी फल हैं।"
+     }
+    },
+    {
+     "q": {
+      "en": "If CAT is coded as 24 (3+1+20), what is the code for DOG?",
+      "hi": "यदि CAT का कोड 24 (3+1+20) है, तो DOG का कोड क्या होगा?"
+     },
+     "o": {
+      "en": [
+       "24",
+       "26",
+       "28",
+       "30"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "D=4, O=15, G=7, so 4+15+7 = 26.",
+      "hi": "D=4, O=15, G=7, अतः 4+15+7 = 26।"
+     }
+    },
+    {
+     "q": {
+      "en": "Ravi walks 6 km east and then 8 km north. How far is he from the starting point?",
+      "hi": "रवि 6 किमी पूर्व और फिर 8 किमी उत्तर की ओर चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?"
+     },
+     "o": {
+      "en": [
+       "10 km",
+       "12 km",
+       "14 km",
+       "2 km"
+      ],
+      "hi": [
+       "10 किमी",
+       "12 किमी",
+       "14 किमी",
+       "2 किमी"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "Distance = √(6² + 8²) = √100 = 10 km.",
+      "hi": "दूरी = √(6² + 8²) = √100 = 10 किमी।"
+     }
+    },
+    {
+     "q": {
+      "en": "Pointing to a man, a woman said, \"He is the son of my mother's only son.\" How is the man related to the woman?",
+      "hi": "एक पुरुष की ओर संकेत करके एक महिला ने कहा, \"वह मेरी माँ के इकलौते पुत्र का पुत्र है।\" वह पुरुष उस महिला का क्या लगता है?"
+     },
+     "o": {
+      "en": [
+       "Brother",
+       "Nephew",
+       "Uncle",
+       "Son"
+      ],
+      "hi": [
+       "भाई",
+       "भतीजा",
+       "चाचा",
+       "पुत्र"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "The mother's only son is the woman's brother, so his son is her nephew.",
+      "hi": "माँ का इकलौता पुत्र महिला का भाई है, इसलिए उसका पुत्र उसका भतीजा हुआ।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "awareness",
+   "name": {
+    "en": "General Awareness",
+    "hi": "सामान्य जागरूकता"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Who wrote the book \"The Discovery of India\"?",
+      "hi": "\"द डिस्कवरी ऑफ इंडिया\" पुस्तक के लेखक कौन हैं?"
+     },
+     "o": {
+      "en": [
+       "Mahatma Gandhi",
+       "Jawaharlal Nehru",
+       "Rabindranath Tagore",
+       "S. Radhakrishnan"
+      ],
+      "hi": [
+       "महात्मा गांधी",
+       "जवाहरलाल नेहरू",
+       "रवींद्रनाथ टैगोर",
+       "एस. राधाकृष्णन"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Jawaharlal Nehru wrote The Discovery of India in 1944 while in Ahmednagar Fort prison.",
+      "hi": "जवाहरलाल नेहरू ने 1944 में अहमदनगर किले की जेल में रहते हुए यह पुस्तक लिखी।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which Article of the Indian Constitution abolishes untouchability?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता का अंत करता है?"
+     },
+     "o": {
+      "en": [
+       "Article 14",
+       "Article 15",
+       "Article 17",
+       "Article 21"
+      ],
+      "hi": [
+       "अनुच्छेद 14",
+       "अनुच्छेद 15",
+       "अनुच्छेद 17",
+       "अनुच्छेद 21"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Article 17 abolishes untouchability and forbids its practice in any form.",
+      "hi": "अनुच्छेद 17 अस्पृश्यता का अंत करता है और किसी भी रूप में इसके आचरण को निषिद्ध करता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which planet is known as the Red Planet?",
+      "hi": "किस ग्रह को लाल ग्रह कहा जाता है?"
+     },
+     "o": {
+      "en": [
+       "Venus",
+       "Mars",
+       "Jupiter",
+       "Mercury"
+      ],
+      "hi": [
+       "शुक्र",
+       "मंगल",
+       "बृहस्पति",
+       "बुध"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Iron oxide on its surface gives Mars a reddish colour.",
+      "hi": "मंगल की सतह पर मौजूद आयरन ऑक्साइड के कारण यह लाल दिखता है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Where is the headquarters of the Reserve Bank of India located?",
+      "hi": "भारतीय रिज़र्व बैंक का मुख्यालय कहाँ स्थित है?"
+     },
+     "o": {
+      "en": [
+       "New Delhi",
+       "Kolkata",
+       "Chennai",
+       "Mumbai"
+      ],
+      "hi": [
+       "नई दिल्ली",
+       "कोलकाता",
+       "चेन्नई",
+       "मुंबई"
+      ]
+     },
+     "a": 3,
+     "e": {
+      "en": "The RBI was set up in 1935 and its headquarters is in Mumbai.",
+      "hi": "RBI की स्थापना 1935 में हुई और इसका मुख्यालय मुंबई में है।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which is the largest Indian state by area?",
+      "hi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन-सा है?"
+     },
+     "o": {
+      "en": [
+       "Madhya Pradesh",
+       "Maharashtra",
+       "Rajasthan",
+       "Uttar Pradesh"
+      ],
+      "hi": [
+       "मध्य प्रदेश",
+       "महाराष्ट्र",
+       "राजस्थान",
+       "उत्तर प्रदेश"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Rajasthan covers about 3.42 lakh sq km, the largest among the states.",
+      "hi": "राजस्थान लगभग 3.42 लाख वर्ग किमी के साथ राज्यों में सबसे बड़ा है।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "quant",
+   "name": {
+    "en": "Quantitative Aptitude",
+    "hi": "संख्यात्मक अभियोग्यता"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What is 25% of 480?",
+      "hi": "480 का 25% कितना होता है?"
+     },
+     "o": {
+      "en": [
+       "100",
+       "110",
+       "120",
+       "130"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "480 × 25/100 = 120.",
+      "hi": "480 × 25/100 = 120।"
+     }
+    },
+    {
+     "q": {
+      "en": "Find the simple interest on ₹5,000 at 8% per annum for 3 years.",
+      "hi": "₹5,000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
+     },
+     "o": {
+      "en": [
+       "₹1,000",
+       "₹1,200",
+       "₹1,400",
+       "₹1,600"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "SI = P×R×T/100 = 5000×8×3/100 = ₹1,200.",
+      "hi": "साधारण ब्याज = मूलधन×दर×समय/100 = 5000×8×3/100 = ₹1,200।"
+     }
+    },
+    {
+     "q": {
+      "en": "Two numbers are in the ratio 3:5 and their sum is 64. Find the smaller number.",
+      "hi": "दो संख्याओं का अनुपात 3:5 है और उनका योग 64 है। छोटी संख्या ज्ञात कीजिए।"
+     },
+     "o": {
+      "en": [
+       "18",
+       "24",
+       "30",
+       "40"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Smaller = 3/(3+5) × 64 = 24.",
+      "hi": "छोटी संख्या = 3/(3+5) × 64 = 24।"
+     }
+    },
+    {
+     "q": {
+      "en": "A 120 m long train crosses a pole in 6 seconds. What is its speed?",
+      "hi": "120 मीटर लंबी एक ट्रेन एक खंभे को 6 सेकंड में पार करती है। उसकी चाल क्या है?"
+     },
+     "o": {
+      "en": [
+       "54 km/h",
+       "60 km/h",
+       "72 km/h",
+       "80 km/h"
+      ],
+      "hi": [
+       "54 किमी/घंटा",
+       "60 किमी/घंटा",
+       "72 किमी/घंटा",
+       "80 किमी/घंटा"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Speed = 120/6 = 20 m/s = 20 × 18/5 = 72 km/h.",
+      "hi": "चाल = 120/6 = 20 मी/से = 20 × 18/5 = 72 किमी/घंटा।"
+     }
+    },
+    {
+     "q": {
+      "en": "What is the average of 10, 20, 30, 40 and 50?",
+      "hi": "10, 20, 30, 40 और 50 का औसत क्या है?"
+     },
+     "o": {
+      "en": [
+       "25",
+       "30",
+       "35",
+       "40"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Sum = 150, and 150 ÷ 5 = 30.",
+      "hi": "योग = 150, और 150 ÷ 5 = 30।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "name": {
+    "en": "English Comprehension",
+    "hi": "अंग्रेज़ी भाषा"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Choose the synonym of \"Abundant\"."
+     },
+     "o": {
+      "en": [
+       "Scarce",
+       "Plentiful",
+       "Rare",
+       "Tiny"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "Abundant means existing in large quantities, the same as plentiful."
+     }
+    },
+    {
+     "q": {
+      "en": "Choose the antonym of \"Ancient\"."
+     },
+     "o": {
+      "en": [
+       "Old",
+       "Historic",
+       "Modern",
+       "Classic"
+      ]
+     },
+     "a": 2,
+     "e": {
+      "en": "Ancient means very old; the opposite is modern."
+     }
+    },
+    {
+     "q": {
+      "en": "Fill in the blank: She ___ to school every day."
+     },
+     "o": {
+      "en": [
+       "go",
+       "goes",
+       "going",
+       "gone"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "A singular subject (She) takes the verb with -s in the simple present: goes."
+     }
+    },
+    {
+     "q": {
+      "en": "One word for \"a person who loves books\":"
+     },
+     "o": {
+      "en": [
+       "Bibliophile",
+       "Philanthropist",
+       "Misogynist",
+       "Pessimist"
+      ]
+     },
+     "a": 0,
+     "e": {
+      "en": "A bibliophile is a lover of books."
+     }
+    },
+    {
+     "q": {
+      "en": "Fill in the blank: He has been living here ___ 2010."
+     },
+     "o": {
+      "en": [
+       "for",
+       "since",
+       "from",
+       "by"
+      ]
+     },
+     "a": 1,
+     "e": {
+      "en": "\"Since\" is used with a fixed point in time (2010)."
+     }
+    }
+   ]
+  }
+ ]
+}

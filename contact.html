@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us - GS Mock Test</title>
+<meta name="description" content="Contact GS Mock Test.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+  <div class="wrap"><div class="page-head"><h1 data-i18n="contact_h"></h1></div>
+    <div class="prose"><p><span data-i18n="c_mail"></span> <a id="mail" href="#"></a></p></div>
+    <div class="form" style="margin-bottom:30px">
+      <label><span data-i18n="c_name"></span><input id="cn" type="text" autocomplete="name"></label>
+      <label><span data-i18n="c_email"></span><input id="ce" type="email" autocomplete="email"></label>
+      <label><span data-i18n="c_msg"></span><textarea id="cm" rows="5"></textarea></label>
+      <div><button class="btn" id="send" type="button" data-i18n="c_send"></button><p style="color:var(--muted);font-size:.82rem;margin-top:8px" data-i18n="c_note"></p></div>
+    </div></div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<noscript><p style="padding:20px;text-align:center">Please turn on JavaScript to use GS Mock Test.</p></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/strings2.js"></script>
+<script src="assets/js/ui.js"></script>
+<script>
+GS.chrome("");
+(function(){var m=(window.GS_CONFIG||{}).email||'',a=document.getElementById('mail');a.textContent=m;a.href='mailto:'+m;
+document.getElementById('send').addEventListener('click',function(){var b=encodeURIComponent('Name: '+document.getElementById('cn').value+'\nEmail: '+document.getElementById('ce').value+'\n\n'+document.getElementById('cm').value);location.href='mailto:'+m+'?subject='+encodeURIComponent('GS Mock Test enquiry')+'&body='+b;});})();
+</script>
+</body>
+</html>
