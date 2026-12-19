@@ -33,6 +33,7 @@ for name in sorted(os.listdir(TESTS)):
         'questions': qs,
         'minutes': t['duration'],
         'marks': round(qs * m['correct'], 2),
+        'wrong': m.get('wrong', 0),
         'sections': len(t['sections']),
         'sectionwise': bool(t.get('sectionwise')),
     })

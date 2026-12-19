@@ -64,7 +64,7 @@
   function render() {
     if (!data) { demoPaint(); return; }
     stats(data); tabs(data);
-    document.getElementById('latest').innerHTML = data.tests.slice(0, 6).map(G.testCard).join('');
+    var lt = document.getElementById('latest'); lt.innerHTML = G.mockRows(data); G.bindCarousels(lt);
     document.getElementById('popular').innerHTML = data.exams.filter(function (e) { return e.pop; }).slice(0, 12).map(function (e) { return G.examCard(data, e); }).join('');
     var cta = document.getElementById('heroStart'); if (cta && data.tests.length) cta.href = 'exam.html?t=' + encodeURIComponent(data.tests[0].id);
     demoPaint();

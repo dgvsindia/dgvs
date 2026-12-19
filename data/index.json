@@ -16,6 +16,7 @@
    "questions": 12,
    "minutes": 12,
    "marks": 12,
+   "wrong": 0,
    "sections": 4,
    "sectionwise": false
   },
@@ -35,6 +36,7 @@
    "questions": 12,
    "minutes": 12,
    "marks": 12,
+   "wrong": 0.25,
    "sections": 3,
    "sectionwise": true
   },
@@ -54,6 +56,7 @@
    "questions": 10,
    "minutes": 10,
    "marks": 10,
+   "wrong": 0.25,
    "sections": 1,
    "sectionwise": false
   },
@@ -73,6 +76,7 @@
    "questions": 12,
    "minutes": 15,
    "marks": 12,
+   "wrong": 0.33,
    "sections": 3,
    "sectionwise": false
   },
@@ -92,6 +96,7 @@
    "questions": 10,
    "minutes": 10,
    "marks": 10,
+   "wrong": 0.25,
    "sections": 1,
    "sectionwise": false
   },
@@ -111,6 +116,7 @@
    "questions": 20,
    "minutes": 20,
    "marks": 40,
+   "wrong": 0.5,
    "sections": 4,
    "sectionwise": false
   },
@@ -130,6 +136,7 @@
    "questions": 12,
    "minutes": 12,
    "marks": 24,
+   "wrong": 0.5,
    "sections": 4,
    "sectionwise": true
   },
@@ -149,6 +156,7 @@
    "questions": 10,
    "minutes": 12,
    "marks": 20,
+   "wrong": 0.67,
    "sections": 1,
    "sectionwise": false
   }

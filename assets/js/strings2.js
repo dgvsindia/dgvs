@@ -44,6 +44,8 @@
     c_name: 'Your name', c_email: 'Your email', c_msg: 'Message', c_send: 'Send message', c_note: 'This opens your email app with the message ready to send.',
     c_mail: 'Email us at'
   });
+  G.addStr('en', { start_test: 'Start Test', resume_test: 'Resume Test', neg_marking: '{n} negative marking', no_negative: 'No negative marking', all_in_cat: 'All {n}', both_lang: 'Hindi + English', scroll_l: 'Scroll left', scroll_r: 'Scroll right' });
+  G.addStr('hi', { start_test: 'टेस्ट शुरू करें', resume_test: 'टेस्ट जारी रखें', neg_marking: '{n} नेगेटिव मार्किंग', no_negative: 'कोई नेगेटिव मार्किंग नहीं', all_in_cat: 'सभी {n}', both_lang: 'हिंदी + अंग्रेज़ी', scroll_l: 'बाएँ खिसकाएँ', scroll_r: 'दाएँ खिसकाएँ' });
   G.addStr('hi', {
     nav_allexams: 'सभी परीक्षाएँ', nav_series: 'टेस्ट सीरीज़', nav_quiz: 'फ्री क्विज़', nav_notes: 'स्टडी नोट्स', hsearch_ph: 'परीक्षा या टेस्ट खोजें',
     view_all_cat: 'सभी देखें', no_match: 'कुछ नहीं मिला। सभी परीक्षाएँ खोजें', foot_tag: 'भारत की हर सरकारी परीक्षा के लिए हिंदी और अंग्रेज़ी में मुफ़्त मॉक टेस्ट।', foot_res: 'संसाधन', foot_company: 'कंपनी',
